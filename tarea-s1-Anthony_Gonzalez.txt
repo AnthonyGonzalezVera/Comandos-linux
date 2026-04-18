@@ -1,0 +1,59 @@
+    1  mkdir proyecto_comandos
+    2  cd proyecto_comandos/
+    3  mkdir documentos imagenes scripts
+    4  cd documentos/
+    5  touch notas.txt
+    6  echo "Primera linea de notas" > notas.txt 
+    8  ls
+    9  cd notas.txt 
+   10  ls
+   11  cd ..
+   12  cd documentos/
+   13  touch nota.txt
+   14  cd ..
+   15  cd..
+   16  cd ..
+   17  cd Desktop/
+   18  mkdir proyecto_comandos
+   19  cd proyecto_comandos/
+   20  mkdir documentos imagenes scripts
+   21  cd documentos/
+   22  touch notas.txt
+   23  echo "Priemra linea de notas, Hola" > notas.txt 
+   24  echo "Segunda liena de notas, Como estamos?" >> notas.txt 
+   25  echo "Tercera linea de notas, Yo bien" >> notas.txt 
+   26  cat notas.txt 
+   27  cp notas.txt ../scripts/backup_notas.txt
+   28  cd ..
+   29  \cd scripts/
+   30  ls
+   31  mv ../scripts/backup_notas.txt ../imagenes/
+   32  cd ..
+   33  cd imagenes/
+   34  ls
+   35  touch resumen.txt
+   36  ls
+   37  clear
+   38  ls
+   39  cd ..
+   40  cd documentos/
+   41  clear
+   42  ls
+   43  touch resumen.txt
+   44  ls
+   45  cat notas.txt > resumen.txt 
+   46  echo "Nueva linea para el archivo" >> resumen.txt 
+   47  cat resumen.txt 
+   48  cd ..
+   49  cd imagenes/
+   50  ls
+   51  rm resumen.txt 
+   52  ls
+   53  clear
+   54  ls
+   55  rm backup_notas.txt 
+   56  ls
+   57  rmdir ../imagenes/
+   58  cd ..
+   59  ls
+   60  history | cat > tarea-s1-Anthony_Gonzalez.txt
