@@ -151,9 +151,8 @@ Las capturas de pantalla evidencian el correcto desarrollo de cada paso.
 
 ## 10. Bibliografía
 
-* Stallman, R. (2015). *GNU/Linux User Guide*
-* Shotts, W. (2019). *The Linux Command Line*
-* https://www.kernel.org/
-* https://docs.github.com/
+* Red Hat. (2023). *Introducción a la línea de comandos en Linux*. Recuperado de https://www.redhat.com/es/topics/linux/what-is-linux *
+* Proyecto GNU. (2023). *Manual de Bash*. Recuperado de https://www.gnu.org/software/bash/manual/bash.html  *
+
 
 
